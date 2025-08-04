@@ -1,0 +1,109 @@
+/* Privacy Policy Banner */
+.policy-banner {
+    background: linear-gradient(135deg, #794afa 0%, #453c5c 100%);
+    padding: 60px 0;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.policy-banner h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* Privacy Policy Content */
+.policy-content {
+    padding: 60px 0;
+}
+
+.policy-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.policy-intro p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--light-text-color);
+}
+
+.policy-sections {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+}
+
+.policy-section {
+    margin-bottom: 40px;
+}
+
+.policy-section h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--secondary-dark-color);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.policy-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 50px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+.policy-section p,
+.policy-section ul {
+    color: var(--light-text-color);
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.policy-section ul {
+    padding-right: 20px;
+}
+
+.policy-section li {
+    margin-bottom: 10px;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.contact-info i {
+    margin-left: 10px;
+    color: var(--primary-color);
+    width: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .policy-banner h1 {
+        font-size: 32px;
+    }
+    
+    .policy-sections {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .policy-banner {
+        padding: 40px 0;
+    }
+    
+    .policy-banner h1 {
+        font-size: 28px;
+    }
+}

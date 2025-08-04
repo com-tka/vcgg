@@ -1,0 +1,468 @@
+/* About Banner */
+.about-banner {
+    background-image: url('../images/about-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.about-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.about-banner .container {
+    position: relative;
+    z-index: 1;
+    color: var(--white-color);
+    text-align: center;
+    width: 100%;
+}
+
+.about-banner h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.breadcrumb a {
+    color: var(--white-color);
+    transition: var(--transition);
+}
+
+.breadcrumb a:hover {
+    color: var(--primary-color);
+}
+
+.breadcrumb .active {
+    color: var(--primary-color);
+}
+
+.breadcrumb span {
+    margin: 0 10px;
+    opacity: 0.7;
+}
+
+/* About Content */
+.about-content {
+    padding: 60px 0;
+}
+
+.about-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    position: relative;
+    padding-bottom: 15px;
+    color: var(--secondary-dark-color);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: var(--light-text-color);
+    line-height: 1.6;
+}
+
+/* About Story */
+.about-story {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 60px;
+    align-items: center;
+}
+
+.story-content {
+    flex: 1;
+}
+
+.story-content h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--secondary-dark-color);
+}
+
+.story-content p {
+    color: var(--light-text-color);
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.achievements {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.achievement {
+    text-align: center;
+}
+
+.achievement .count {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.achievement .title {
+    font-size: 14px;
+    color: var(--light-text-color);
+}
+
+.story-image {
+    flex: 0 0 45%;
+}
+
+.story-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+}
+
+/* About Mission */
+.about-mission {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 60px;
+    align-items: center;
+}
+
+.mission-image {
+    flex: 0 0 45%;
+}
+
+.mission-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+}
+
+.mission-content {
+    flex: 1;
+}
+
+.mission-content h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--secondary-dark-color);
+}
+
+.mission-content p {
+    color: var(--light-text-color);
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.mission-list {
+    margin-top: 20px;
+    padding-right: 20px;
+}
+
+.mission-list li {
+    margin-bottom: 10px;
+    color: var(--light-text-color);
+    position: relative;
+}
+
+.mission-list li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    margin-left: 10px;
+    color: var(--primary-color);
+}
+
+/* About Values */
+.about-values {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.about-values h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: var(--secondary-dark-color);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.value-card {
+    background-color: var(--white-color);
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+}
+
+.value-icon {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(255, 107, 107, 0.1);
+    color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 20px;
+    transition: var(--transition);
+}
+
+.value-card:hover .value-icon {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.value-card h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: var(--secondary-dark-color);
+}
+
+.value-card p {
+    color: var(--light-text-color);
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* About Team */
+.about-team {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.about-team h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: var(--secondary-dark-color);
+}
+
+.team-subtitle {
+    color: var(--light-text-color);
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.team-member {
+    background-color: var(--white-color);
+    border-radius: 10px;
+    box-shadow: var(--box-shadow);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+}
+
+.member-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.member-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.team-member:hover .member-image img {
+    transform: scale(1.1);
+}
+
+.member-social {
+    position: absolute;
+    bottom: -50px;
+    right: 0;
+    width: 100%;
+    background-color: rgba(255, 107, 107, 0.9);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    transition: var(--transition);
+}
+
+.team-member:hover .member-social {
+    bottom: 0;
+}
+
+.member-social a {
+    width: 35px;
+    height: 35px;
+    background-color: var(--white-color);
+    color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.member-social a:hover {
+    background-color: var(--secondary-dark-color);
+    color: var(--white-color);
+}
+
+.member-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.member-info h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: var(--secondary-dark-color);
+}
+
+.member-info span {
+    font-size: 14px;
+    color: var(--light-text-color);
+}
+
+/* Newsletter */
+.newsletter {
+    padding: 60px 0;
+    background-color: var(--secondary-dark-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 12px 20px;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+}
+
+.newsletter-form button {
+    padding: 0 25px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 0 5px 5px 0;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.newsletter-form button:hover {
+    background-color: var(--white-color);
+    color: var(--primary-color);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .about-story, .about-mission {
+        flex-direction: column;
+    }
+    
+    .story-image, .mission-image {
+        flex: 0 0 100%;
+        order: -1;
+    }
+    
+    .values-grid, .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-banner h1 {
+        font-size: 28px;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+    
+    .achievements {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .newsletter-form input, 
+    .newsletter-form button {
+        border-radius: 5px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .values-grid, .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .member-info {
+        padding: 15px;
+    }
+}

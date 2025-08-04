@@ -1,0 +1,93 @@
+/* Category Banner */
+.category-banner {
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.category-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.men-banner {
+    background-image: url('../images/men-banner.jpg');
+}
+
+.category-banner .container {
+    position: relative;
+    z-index: 1;
+    color: var(--white-color);
+    text-align: center;
+    width: 100%;
+}
+
+.category-banner h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.breadcrumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.breadcrumb a {
+    color: var(--white-color);
+    transition: var(--transition);
+}
+
+.breadcrumb a:hover {
+    color: var(--primary-color);
+}
+
+.breadcrumb .active {
+    color: var(--primary-color);
+}
+
+.breadcrumb span {
+    margin: 0 10px;
+    opacity: 0.7;
+}
+
+/* Category Content */
+.category-content {
+    padding: 60px 0;
+}
+
+.category-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.category-intro h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: var(--secondary-dark-color);
+}
+
+.category-intro p {
+    color: var(--light-text-color);
+    line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .category-banner h1 {
+        font-size: 28px;
+    }
+    
+    .category-intro h2 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حمالة صدر نسائية - StaylorBash Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    <header class="header">
+        <!-- Same header content as index.html -->
+    </header>
+
+    <!-- Product Banner -->
+    <section class="product-banner">
+        <div class="container">
+            <h1>حمالة صدر نسائية</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span> / </span>
+                <a href="shop.html">المتجر</a>
+                <span> / </span>
+                <a href="category-women.html">حريمي</a>
+                <span> / </span>
+                <a href="product.html" class="active">حمالة صدر نسائية</a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="product-details">
+        <div class="container">
+            <div class="product-wrapper">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="product-lg1.jpg" alt="حمالة صدر نسائية" id="main-image">
+                    </div>
+                    <div class="thumbnail-images">
+                        <div class="thumbnail active" data-image="product-lg1.jpg">
+                            <img src="product-thumb1.jpg" alt="حمالة صدر نسائية">
+                        </div>
+                        <div class="thumbnail" data-image="images/product-lg2.jpg">
+                            <img src="product-thumb2.jpg" alt="حمالة صدر نسائية">
+                        </div>
+                        <div class="thumbnail" data-image="product-lg3.jpg">
+                            <img src="product-thumb3.jpg" alt="حمالة صدر نسائية">
+                        </div>
+                        <div class="thumbnail" data-image="product-lg4.jpg">
+                            <img src="product-thumb4.jpg" alt="حمالة صدر نسائية">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Summary -->
+                <div class="product-summary">
+                    <h2 class="product-title">حمالة صدر نسائية</h2>
+                    <div class="product-meta">
+                        <div class="product-sku">رقم المنتج: <span>WB12345</span></div>
+                        <div class="product-availability">التوفر: <span class="in-stock">في المخزن</span></div>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <a href="#reviews" class="review-link">(12 تقييم)</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-price">
+                        <span class="current-price">120 ج.م</span>
+                        <span class="old-price">150 ج.م</span>
+                        <span class="discount-percentage">-20%</span>
+                    </div>
+                    
+                    <div class="product-description">
+                        <p>حمالة صدر نسائية عالية الجودة بتصميم مريح وأنيق، مصنوعة من مواد قطنية ناعمة على البشرة. مثالية للارتداء اليومي مع توفير الدعم اللازم.</p>
+                    </div>
+                    
+                    <div class="product-variations">
+                        <!-- Color Variation -->
+                        <div class="variation">
+                            <h4>اللون:</h4>
+                            <div class="color-options">
+                                <div class="color-option active">
+                                    <input type="radio" name="color" id="color-red" checked>
+                                    <label for="color-red" style="background-color: #ff6b6b;"></label>
+                                </div>
+                                <div class="color-option">
+                                    <input type="radio" name="color" id="color-black">
+                                    <label for="color-black" style="background-color: #000;"></label>
+                                </div>
+                                <div class="color-option">
+                                    <input type="radio" name="color" id="color-beige">
+                                    <label for="color-beige" style="background-color: #f5f5dc;"></label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Size Variation -->
+                        <div class="variation">
+                            <h4>المقاس:</h4>
+                            <div class="size-options">
+                                <div class="size-option">
+                                    <input type="radio" name="size" id="size-s">
+                                    <label for="size-s">S</label>
+                                </div>
+                                <div class="size-option active">
+                                    <input type="radio" name="size" id="size-m" checked>
+                                    <label for="size-m">M</label>
+                                </div>
+                                <div class="size-option">
+                                    <input type="radio" name="size" id="size-l">
+                                    <label for="size-l">L</label>
+                                </div>
+                                <div class="size-option">
+                                    <input type="radio" name="size" id="size-xl">
+                                    <label for="size-xl">XL</label>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Quantity -->
+                        <div class="variation">
+                            <h4>الكمية:</h4>
+                            <div class="quantity-selector">
+                                <button class="decrease-qty">-</button>
+                                <input type="number" value="1" min="1">
+                                <button class="increase-qty">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="add-to-cart">أضف إلى السلة</button>
+                        <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                    </div>
+                    
+                    <div class="product-share">
+                        <h4>شارك المنتج:</h4>
+                        <div class="share-buttons">
+                            <a href="https://www.facebook.com/share/1Ya6FfEXMC/" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://t.me/+7gnWTUahSjs2YmE0" class="telegram"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://com-tka.github.io/f/" class="account manager"><i class="fab fa-account"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="description">الوصف</button>
+                <button class="tab-btn" data-tab="additional-info">معلومات إضافية</button>
+                <button class="tab-btn" data-tab="reviews">التقييمات (12)</button>
+            </div>
+            
+            <div class="tabs-content">
+                <!-- Description Tab -->
+                <div class="tab-pane active" id="description">
+                    <h3>تفاصيل المنتج</h3>
+                    <p>حمالة صدر نسائية مصنوعة من خليط القطن والاسباندكس لتحقيق أقصى درجات الراحة والتنفس. تتميز بتصميم عصري وأنيق مع دعم ممتاز للصدر. الأشرطة المطاطية الواسعة توزع الضغط بشكل متساوٍ لتجنب أي شعور بعدم الراحة.</p>
+                    
+                    <h3>مميزات المنتج</h3>
+                    <ul>
+                        <li>مصنوعة من 95% قطن و5% اسباندكس</li>
+                        <li>تصميم مريح مع دعم ممتاز</li>
+                        <li>أشرطة كتف قابلة للتعديل</li>
+                        <li>حاشية مسطحة تحت الصدر</li>
+                        <li>متوفرة بعدة ألوان ومقاسات</li>
+                        <li>مناسبة للارتداء اليومي</li>
+                    </ul>
+                    
+                    <h3>العناية بالمنتج</h3>
+                    <p>يوصى بغسل المنتج يدوياً أو في الغسالة على دورة لطيفة باستخدام ماء بارد. تجنب استخدام المبيضات أو المنظفات القوية. يفضل التجفيف في الظل بعيداً عن أشعة الشمس المباشرة.</p>
+                </div>
+                
+                <!-- Additional Info Tab -->
+                <div class="tab-pane" id="additional-info">
+                    <table>
+                        <tr>
+                            <th>الوزن</th>
+                            <td>0.1 كجم</td>
+                        </tr>
+                        <tr>
+                            <th>المقاسات</th>
+                            <td>S, M, L, XL</td>
+                        </tr>
+                        <tr>
+                            <th>الألوان</th>
+                            <td>أحمر, أسود, بيج</td>
+                        </tr>
+                        <tr>
+                            <th>المادة</th>
+                            <td>95% قطن, 5% اسباندكس</td>
+                        </tr>
+                        <tr>
+                            <th>بلد المنشأ</th>
+                            <td>مصر</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <!-- Reviews Tab -->
+                <div class="tab-pane" id="reviews">
+                    <div class="reviews-summary">
+                        <div class="average-rating">
+                            <div class="avg-rating">4.4</div>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="total-reviews">بناءً على 12 تقييم</div>
+                        </div>
+                        
+                        <div class="rating-bars">
+                            <div class="rating-bar">
+                                <span>5 نجوم</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 70%;"></div>
+                                </div>
+                                <span>70%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>4 نجوم</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 20%;"></div>
+                                </div>
+                                <span>20%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>3 نجوم</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 5%;"></div>
+                                </div>
+                                <span>5%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>2 نجوم</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 3%;"></div>
+                                </div>
+                                <span>3%</span>
+                            </div>
+                            <div class="rating-bar">
+                                <span>1 نجمة</span>
+                                <div class="bar">
+                                    <div class="fill" style="width: 2%;"></div>
+                                </div>
+                                <span>2%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="customer-reviews">
+                        <h3>تقييمات العملاء</h3>
+                        
+                        <!-- Review 1 -->
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer">
+                                    <img src="images/reviewer1.jpg" alt="المستخدم">
+                                    <h4>سارة محمود</h4>
+                                </div>
+                                <div class="review-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="review-date">منذ 3 أيام</span>
+                                </div>
+                            </div>
+                            <div class="review-content">
+                                <h5>منتج رائع!</h5>
+                                <p>الحمالة مريحة جداً وتدعم الصدر بشكل ممتاز. القماش ناعم على البشرة ولا يسبب أي تهيج. أنصح بها بشدة.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 2 -->
+                        <div class="review">
+                            <div class="review-header">
+                                <div class="reviewer">
+                                    <img src="images/reviewer2.jpg" alt="المستخدم">
+                                    <h4>مريم أحمد</h4>
+                                </div>
+                                <div class="review-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span class="review-date">منذ أسبوع</span>
+                                </div>
+                            </div>
+                            <div class="review-content">
+                                <h5>جيدة ولكن...</h5>
+                                <p>التصميم جميل والجودة جيدة ولكن الأشرطة أطول قليلاً مما توقعت. غير ذلك المنتج ممتاز.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Add Review Form -->
+                    <div class="add-review">
+                        <h3>أضف تقييمك</h3>
+                        <form class="review-form">
+                            <div class="form-group">
+                                <label for="review-name">الاسم</label>
+                                <input type="text" id="review-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-email">البريد الإلكتروني</label>
+                                <input type="email" id="review-email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>التقييم</label>
+                                <div class="rating-input">
+                                    <input type="radio" name="rating" id="rating-5" value="5">
+                                    <label for="rating-5"><i class="fas fa-star"></i></label>
+                                    <input type="radio" name="rating" id="rating-4" value="4">
+                                    <label for="rating-4"><i class="fas fa-star"></i></label>
+                                    <input type="radio" name="rating" id="rating-3" value="3">
+                                    <label for="rating-3"><i class="fas fa-star"></i></label>
+                                    <input type="radio" name="rating" id="rating-2" value="2">
+                                    <label for="rating-2"><i class="fas fa-star"></i></label>
+                                    <input type="radio" name="rating" id="rating-1" value="1">
+                                    <label for="rating-1"><i class="fas fa-star"></i></label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-title">عنوان التقييم</label>
+                                <input type="text" id="review-title" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="review-text">التقييم</label>
+                                <textarea id="review-text" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">إرسال التقييم</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+        <div class="container">
+            <h2 class="section-title">منتجات ذات صلة</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="related1.jpg" alt="منتج ذات صلة 1">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="15"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="15"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">حمالة صدر رياضية</h3>
+                        <div class="product-price">
+                            <span class="current-price">135 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="15">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="related2.jpg" alt="منتج ذات صلة 2">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="16"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="16"><i class="far fa-heart"></i></button>
+                        </div>
+                        <span class="new-badge">جديد</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">كلسون نسائي</h3>
+                        <div class="product-price">
+                            <span class="current-price">85 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="16">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="images/related3.jpg" alt="منتج ذات صلة 3">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="17"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="17"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">طقم داخلى اولادي</h3>
+                        <div class="product-price">
+                            <span class="current-price">200 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="17">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="elated4.jpg" alt="منتج ذات صلة 4">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="18"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="18"><i class="far fa-heart"></i></button>
+                        </div>
+                        <span class="discount-badge">-10%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">حمالة صدر كلاسيكية</h3>
+                        <div class="product-price">
+                            <span class="current-price">110 ج.م</span>
+                            <span class="old-price">125 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="18">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-col">
+                    <h3>عن المتجر</h3>
+                    <p>StaylorBash متجر متخصص في بيع الملابس الداخلية للرجال والنساء والأطفال بأعلى جودة وأفضل الأسعار.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1Ya6FfEXMC/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/+7gnWTUahSjs2YmE0" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="shop.html">المتجر</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>خدمة العملاء</h3>
+                    <ul>
+                        <li><a href="contact.html">مركز المساعدة</a></li>
+                        <li><a href="track-order.html">تتبع الطلب</a></li>
+                        <li><a href="returns.html">الإرجاع والاستبدال</a></li>
+                        <li><a href="shipping.html">الشحن والتوصيل</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>معلومات الاتصال</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> العنوان: الاسكندرية ، مصر</li>
+                        <li><i class="fas fa-phone"></i> الهاتف: 01126121595</li>
+                        <li><i class="fas fa-envelope"></i> البريد الإلكتروني: staylorbash@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    &copy; 2021 StaylorBash Store. جميع الحقوق محفوظة.
+                </div>
+                <div class="payment-methods">
+                    <img src="visa.png" alt="فيزا">
+                    <img src="mastercard.png" alt="ماستركارد">
+                    <img src="paypal.png" alt="باي بال">
+                    <img src="cash-on-delivery.png" alt="الدفع عند الاستلام">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal (Same as index.html) -->
+    <div class="quick-view-modal">
+        <!-- Same modal content as index.html -->
+    </div>
+
+    <script src="script.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

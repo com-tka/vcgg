@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة - StaylorBash Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="faq.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="welcome-msg">مرحباً في  ستايلور باش</div>
+                <div class="top-links">
+                    <a href="login.html"><i class="fas fa-user"></i> تسجيل الدخول</a>
+                    <a href="register.html"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+                    <a href="offers.html"><i class="fas fa-percentage"></i> العروض</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="logo.png" alt="StaylorBash Store">
+                        <span>StaylorBash</span>
+                    </a>
+                </div>
+                
+                <div class="search-box">
+                    <form action="search.html">
+                        <input type="text" placeholder="ابحث عن منتجات...">
+                        <button type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+                
+                <div class="header-icons">
+                    <a href="wishlist.html"><i class="far fa-heart"></i></a>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="category-men.html">رجالي</a></li>
+                    <li><a href="category-women.html">حريمي</a></li>
+                    <li><a href="category-kids.html">أطفال</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- FAQ Banner -->
+    <section class="faq-banner">
+        <div class="container">
+            <h1>الأسئلة الشائعة</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span> / </span>
+                <a href="faq.html" class="active">الأسئلة الشائعة</a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="faq-content">
+        <div class="container">
+            <div class="faq-intro">
+                <h2 class="section-title">كيف يمكننا مساعدتك؟</h2>
+                <p class="section-subtitle">لدينا أجوبة على معظم الأسئلة الشائعة التي قد تطرحها. إذا لم تجد ما تبحث عنه، لا تتردد في <a href="contact.html">الاتصال بنا</a>.</p>
+            </div>
+            
+            <div class="faq-search">
+                <form>
+                    <input type="text" placeholder="ابحث في الأسئلة الشائعة...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            
+            <div class="faq-categories">
+                <button class="category-btn active" data-category="all">الكل</button>
+                <button class="category-btn" data-category="shipping">الشحن والتوصيل</button>
+                <button class="category-btn" data-category="returns">الإرجاع والاستبدال</button>
+                <button class="category-btn" data-category="payments">الدفع والسداد</button>
+                <button class="category-btn" data-category="products">المنتجات</button>
+                <button class="category-btn" data-category="account">الحساب</button>
+            </div>
+            
+            <div class="faq-accordion">
+                <!-- Shipping Questions -->
+                <div class="faq-section" data-category="shipping">
+                    <h3 class="section-title">الشحن والتوصيل</h3>
+                    <div class="accordion">
+                        <!-- Question 1 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>ما هي مدة التوصيل المتوقعة؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>مدة التوصيل تتراوح بين 2-5 أيام عمل داخل القاهرة الكبرى، و3-7 أيام عمل لباقي المحافظات. قد تختلف المدة حسب المنطقة وشركة الشحن.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>ما هي تكلفة الشحن؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>تكلفة الشحن العادي 30 ج.م داخل القاهرة الكبرى و40 ج.م لباقي المحافظات. الشحن السريع يكلف 50 ج.م لجميع المحافظات. نقدم شحن مجاني للطلبات فوق 500 ج.م.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 3 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف أتتبع طلبي؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>بعد شحن طلبك، سنرسل لك رسالة على بريدك الإلكتروني أو واتساب تحتوي على رقم التتبع وروابط تتبع الطلب حسب شركة الشحن.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 4 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>هل تقدمون الشحن الدولي؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>حالياً نقدم الشحن داخل مصر فقط. لكننا نعمل على توسيع خدماتنا لتشمل الشحن الدولي في المستقبل القريب.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Returns Questions -->
+                <div class="faq-section" data-category="returns">
+                    <h3 class="section-title">الإرجاع والاستبدال</h3>
+                    <div class="accordion">
+                        <!-- Question 1 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>ما هي سياسة الإرجاع والاستبدال؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>يمكنك إرجاع أو استبدال المنتج خلال 14 يومًا من استلامه، بشرط أن يكون بحالته الأصلية مع العلامات والغلاف. بعض المنتجات مثل الملابس الداخلية غير قابلة للإرجاع لأسباب صحية.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف يمكنني إرجاع منتج؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>يمكنك طلب إرجاع المنتج من خلال صفحة "تتبع الطلب" أو بالاتصال بنا. سنرسل لك تعليمات مفصلة حول كيفية إرجاع المنتج.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 3 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>ما هي مدة استرداد المبلغ؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>بعد استلام المنتج المرتجع والتحقق منه، سيتم استرداد المبلغ خلال 3-5 أيام عمل حسب طريقة الدفع الأصلية.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Payments Questions -->
+                <div class="faq-section" data-category="payments">
+                    <h3 class="section-title">الدفع والسداد</h3>
+                    <div class="accordion">
+                        <!-- Question 1 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>ما هي طرق الدفع المتاحة؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>نحن نقبل الدفع عند الاستلام، التحويل البنكي، وبطاقات الائتمان/الخصم (فيزا، ماستركارد) عبر بوابة الدفع الآمنة.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>هل الدفع عبر الإنترنت آمن؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>نعم، جميع عمليات الدفع عبر الإنترنت تتم عبر بوابات دفع معتمدة وآمنة مع تشفير SSL. نحن لا نخزن أي معلومات بطاقتك الائتمانية على موقعنا.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 3 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>هل يمكنني الدفع بالتقسيط؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>حالياً لا نقدم خيار الدفع بالتقسيط، لكننا نعمل على توفير هذه الخدمة في المستقبل القريب.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Products Questions -->
+                <div class="faq-section" data-category="products">
+                    <h3 class="section-title">المنتجات</h3>
+                    <div class="accordion">
+                        <!-- Question 1 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>ما هي المواد المستخدمة في منتجاتكم؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>نستخدم مواد عالية الجودة مثل القطن بنسبة 95-100% مع بعض الإضافات مثل الإسباندكس لتحسين المرونة والراحة. جميع المواد آمنة على البشرة ولا تسبب أي تهيج.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف أختار المقاس المناسب؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>لدينا دليل المقاسات في صفحة كل منتج. يمكنك قياس محيط الخصر أو الصدر حسب نوع المنتج ومقارنته بالجدول لاختيار المقاس المناسب. يمكنك أيضاً الاتصال بنا للمساعدة.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 3 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>هل لديكم منتجات للأطفال؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>نعم، لدينا قسم خاص بملابس الأطفال الداخلية المصنوعة من القطن العضوي الناعم والآمن على بشرة الأطفال.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 4 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف أعرف أن المنتج متوفر؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>جميع المنتجات المعروضة في المتجر متوفرة إلا إذا ظهرت علامة "غير متوفر" على المنتج. يمكنك أيضاً التواصل معنا للاستفسار عن توفر مقاس أو لون معين.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Account Questions -->
+                <div class="faq-section" data-category="account">
+                    <h3 class="section-title">الحساب</h3>
+                    <div class="accordion">
+                        <!-- Question 1 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف أنشئ حساباً جديداً؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>يمكنك إنشاء حساب جديد من خلال الضغط على "إنشاء حساب" في أعلى الصفحة، ثم ملء النموذج بالمعلومات المطلوبة وتأكيد الحساب عبر البريد الإلكتروني.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 2 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف أستعيد كلمة المرور؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>اضغط على "نسيت كلمة المرور" في صفحة تسجيل الدخول، ثم أدخل بريدك الإلكتروني لتصلك تعليمات إعادة تعيين كلمة المرور.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Question 3 -->
+                        <div class="accordion-item">
+                            <button class="accordion-btn">
+                                <span>كيف أعدل معلومات حسابي؟</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <p>بعد تسجيل الدخول، يمكنك تعديل معلومات حسابك من صفحة "حسابي" في القائمة العلوية.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-contact">
+                <h3>لا تزال لديك أسئلة؟</h3>
+                <p>إذا لم تجد إجابة لسؤالك، لا تتردد في التواصل مع فريق خدمة العملاء لدينا.</p>
+                <a href="contact.html" class="btn">اتصل بنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-col">
+                    <h3>عن المتجر</h3>
+                    <p>StaylorBash متجر متخصص في بيع الملابس الداخلية للرجال والنساء والأطفال بأعلى جودة وأفضل الأسعار.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1Ya6FfEXMC/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/+7gnWTUahSjs2YmE0" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="shop.html">المتجر</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>خدمة العملاء</h3>
+                    <ul>
+                        <li><a href="contact.html">مركز المساعدة</a></li>
+                        <li><a href="track-order.html">تتبع الطلب</a></li>
+                        <li><a href="returns.html">الإرجاع والاستبدال</a></li>
+                        <li><a href="shipping.html">الشحن والتوصيل</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>معلومات الاتصال</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> العنوان: الاسكندرية ، مصر</li>
+                        <li><i class="fas fa-phone"></i> الهاتف: 01126121595</li>
+                        <li><i class="fas fa-envelope"></i> البريد الإلكتروني: staylorbash@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    &copy; 2021 StaylorBash Store. جميع الحقوق محفوظة.
+                </div>
+                <div class="payment-methods">
+                    <img src="visa.png" alt="فيزا">
+                    <img src="mastercard.png" alt="ماستركارد">
+                    <img src="paypal.png" alt="باي بال">
+                    <img src="cash-on-delivery.png" alt="الدفع عند الاستلام">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>></script>
+</body>
+</html>ript>
+</body>
+</html>

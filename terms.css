@@ -1,0 +1,114 @@
+/* Terms Banner */
+.terms-banner {
+    background: linear-gradient(135deg, #453c5c 0%, #794afa 100%);
+    padding: 60px 0;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.terms-banner h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* Terms Content */
+.terms-content {
+    padding: 60px 0;
+}
+
+.terms-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.terms-intro p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--light-text-color);
+}
+
+.terms-sections {
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: var(--box-shadow);
+}
+
+.terms-section {
+    margin-bottom: 40px;
+}
+
+.terms-section h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--secondary-dark-color);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.terms-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 50px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+.terms-section p,
+.terms-section ul {
+    color: var(--light-text-color);
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.terms-section ul {
+    padding-right: 20px;
+}
+
+.terms-section li {
+    margin-bottom: 10px;
+}
+
+.terms-section a {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.contact-info i {
+    margin-left: 10px;
+    color: var(--primary-color);
+    width: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .terms-banner h1 {
+        font-size: 32px;
+    }
+    
+    .terms-sections {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .terms-banner {
+        padding: 40px 0;
+    }
+    
+    .terms-banner h1 {
+        font-size: 28px;
+    }
+}

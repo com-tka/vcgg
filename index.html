@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StaylorBash Store - متجر الملابس الداخلية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="top-bar">
+        <div class="container">
+            <div class="welcome-msg">مرحباً في ستايلور باش</div>
+            <div class="top-links">
+                <a href="login.html"><i class="fas fa-user"></i> تسجيل الدخول</a>
+                <a href="register.html"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+                <a href="offers.html"><i class="fas fa-percentage"></i> العروض</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="logo.png" alt="StaylorBash Store">
+                    <span>StaylorBash</span>
+                </a>
+            </div>
+            
+            <!-- إضافة زر القائمة المزدوجة -->
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="search-box">
+                <form action="search.html">
+                    <input type="text" placeholder="ابحث عن منتجات...">
+                    <button type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+            
+            <div class="header-icons">
+                <a href="wishlist.html"><i class="far fa-heart"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="shop.html">المتجر</a></li>
+                <li><a href="category-men.html">رجالي</a></li>
+                <li><a href="category-women.html">حريمي</a></li>
+                <li><a href="category-kids.html">أطفال</a></li>
+                <li><a href="offers.html">العروض</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <!-- Hero Section with 3D Effects -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background-image: url('hero1.jpg');">
+                <div class="slide-content">
+                    <h1 class="slide-title">مجموعة الصيف الجديدة</h1>
+                    <p class="slide-text">خصم يصل إلى 30% على جميع المنتجات</p>
+                    <a href="category-women.html" class="btn">تسوق الآن</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('hero2.jpg');">
+                <div class="slide-content">
+                    <h1 class="slide-title">أفضل الملابس الداخلية</h1>
+                    <p class="slide-text">راحة وأناقة في كل منتج</p>
+                    <a href="shop.html" class="btn">استكشف المجموعة</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('hero3.jpg');">
+                <div class="slide-content">
+                    <h1 class="slide-title">عروض خاصة للأطفال</h1>
+                    <p class="slide-text">تصاميم ناعمة وآمنة لأطفالك</p>
+                    <a href="category-kids.html" class="btn">عرض المنتجات</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-slide"><i class="fas fa-chevron-right"></i></button>
+            <button class="next-slide"><i class="fas fa-chevron-left"></i></button>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">تصفح حسب الفئة</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="men-category.jpg" alt="ملابس رجالية">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <h3>رجالي</h3>
+                    <a href="category-men.html" class="btn">عرض المنتجات</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="women-category.jpg" alt="ملابس نسائية">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <h3>حريمي</h3>
+                    <a href="category-women.html" class="btn">عرض المنتجات</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="kids-category.jpg" alt="ملابس أطفال">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <h3>أطفال</h3>
+                    <a href="category-kids.html" class="btn">عرض المنتجات</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">منتجات مميزة</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="product1.jpg" alt="منتج 1">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="1"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="1"><i class="far fa-heart"></i></button>
+                        </div>
+                        <span class="discount-badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">حمالة صدر نسائية</h3>
+                        <div class="product-price">
+                            <span class="current-price">120 ج.م</span>
+                            <span class="old-price">150 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="1">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="product2.jpg" alt="منتج 2">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="2"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="2"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">بوكسر رجالي</h3>
+                        <div class="product-price">
+                            <span class="current-price">90 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="2">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="product3.jpg" alt="منتج 3">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="3"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="3"><i class="far fa-heart"></i></button>
+                        </div>
+                        <span class="new-badge">جديد</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">طقم داخلى اولادي</h3>
+                        <div class="product-price">
+                            <span class="current-price">155 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="3">أضف إلى السلة</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="product4.jpg" alt="منتج 4">
+                        <div class="product-actions">
+                            <button class="quick-view" data-id="4"><i class="fas fa-eye"></i></button>
+                            <button class="add-to-wishlist" data-id="4"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">اندر حريمي</h3>
+                        <div class="product-price">
+                            <span class="current-price">140 ج.م</span>
+                        </div>
+                        <button class="add-to-cart" data-id="4">أضف إلى السلة</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="shop.html" class="btn">عرض جميع المنتجات</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="special-offers">
+        <div class="container">
+            <h2 class="section-title">عروض خاصة</h2>
+            <div class="offer-banner">
+                <div class="offer-content">
+                    <h3>خصم 17% على المجموعة الكاملة</h3>
+                    <p>عرض لفترة محدودة فقط</p>
+                    <a href="offers.html" class="btn">تسوق الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">آراء عملائنا</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <p>"جوده البوكسر اللي اخدته ممتازة وخدمه عملاء قمه في الرقي والاحترام ومش اول تعامل بإذن الله"</p>
+                        <div class="testimonial-author">
+                            <img src="client1.jpg" alt="عميل 1">
+                            <h4>أحمد محمد</h4>
+                            <span>عميل منذ 2022</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"التصاميم جميلة والخامة ناعمة ومريحة .. شكرا لكم ♡"</p>
+                        <div class="testimonial-author">
+                            <img src="client2.jpg" alt="عميل 2">
+                            <h4>سارة محمود</h4>
+                            <span>عميلة منذ 2023</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"الأسعار مناسبة جداً للجودة المقدمة. أوصي بهذا المتجر لأصدقائي."</p>
+                        <div class="testimonial-author">
+                            <img src="client3.jpg" alt="عميل 3">
+                            <h4>محمود عبدالله</h4>
+                            <span>عميل منذ 2021</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="prev-testimonial"><i class="fas fa-chevron-right"></i></button>
+                <button class="next-testimonial"><i class="fas fa-chevron-left"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>اشترك في نشرتنا البريدية</h2>
+                <p>احصل على آخر العروض والتخفيضات مباشرة إلى بريدك الإلكتروني</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني">
+                    <button type="submit" class="btn">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-col">
+                    <h3>عن المتجر</h3>
+                    <p>StaylorBash متجر متخصص في بيع الملابس الداخلية للرجال والنساء والأطفال بأعلى جودة وأفضل الأسعار.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1Ya6FfEXMC/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/+7gnWTUahSjs2YmE0" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="shop.html">المتجر</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>خدمة العملاء</h3>
+                    <ul>
+                        <li><a href="contact.html">مركز المساعدة</a></li>
+                        <li><a href="track-order.html">تتبع الطلب</a></li>
+                        <li><a href="returns.html">الإرجاع والاستبدال</a></li>
+                        <li><a href="shipping.html">الشحن والتوصيل</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>معلومات الاتصال</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> العنوان: الاسكندرية ، مصر</li>
+                        <li><i class="fas fa-phone"></i> الهاتف: 01126121595</li>
+                        <li><i class="fas fa-envelope"></i> البريد الإلكتروني: staylorbash@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    &copy; 2021 StaylorBash Store. جميع الحقوق محفوظة.
+                </div>
+                <div class="payment-methods">
+                    <img src="visa.png" alt="فيزا">
+                    <img src="mastercard.png" alt="ماستركارد">
+                    <img src="paypal.png" alt="باي بال">
+                    <img src="cash-on-delivery.png" alt="الدفع عند الاستلام">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-product-details">
+                <!-- Content will be loaded via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>/body>
+</html>pt>
+</body>
+</html>t src="script.js"></script>
+</body>
+</html>pt.js"></script>
+</body>
+</html>

@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المتجر - StaylorBash Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="shop.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="welcome-msg">مرحباً في  ستايلور باش</div>
+                <div class="top-links">
+                    <a href="login.html"><i class="fas fa-user"></i> تسجيل الدخول</a>
+                    <a href="register.html"><i class="fas fa-user-plus"></i> إنشاء حساب</a>
+                    <a href="offers.html"><i class="fas fa-percentage"></i> العروض</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="logo.png" alt="StaylorBash Store">
+                        <span>StaylorBash</span>
+                    </a>
+                </div>
+                
+                <div class="search-box">
+                    <form action="search.html">
+                        <input type="text" placeholder="ابحث عن منتجات...">
+                        <button type="submit"><i class="fas fa-search"></i></button>
+                    </form>
+                </div>
+                
+                <div class="header-icons">
+                    <a href="wishlist.html"><i class="far fa-heart"></i></a>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="category-men.html">رجالي</a></li>
+                    <li><a href="category-women.html">حريمي</a></li>
+                    <li><a href="category-kids.html">أطفال</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- Shop Banner -->
+    <section class="shop-banner">
+        <div class="container">
+            <h1>المتجر</h1>
+            <nav class="breadcrumb">
+                <a href="index.html">الرئيسية</a>
+                <span> / </span>
+                <a href="shop.html" class="active">المتجر</a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section class="shop-content">
+        <div class="container">
+            <div class="shop-wrapper">
+                <!-- Sidebar -->
+                <aside class="shop-sidebar">
+                    <!-- Categories -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">الفئات</h3>
+                        <ul class="category-list">
+                            <li><a href="category-men.html">رجالي <span>(45)</span></a></li>
+                            <li><a href="category-women.html">حريمي <span>(68)</span></a></li>
+                            <li><a href="category-kids.html">أطفال <span>(32)</span></a></li>
+                            <li><a href="offers.html">العروض <span>(15)</span></a></li>
+                            <li><a href="shop.html">الكل <span>(145)</span></a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Price Filter -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">تصفية حسب السعر</h3>
+                        <div class="price-filter">
+                            <div class="price-slider">
+                                <div class="price-slider-track"></div>
+                                <input type="range" min="0" max="500" value="0" class="price-slider-min">
+                                <input type="range" min="0" max="500" value="500" class="price-slider-max">
+                            </div>
+                            <div class="price-inputs">
+                                <div class="price-input">
+                                    <label for="min-price">من</label>
+                                    <input type="number" id="min-price" value="0" min="0" max="500">
+                                </div>
+                                <div class="price-input">
+                                    <label for="max-price">إلى</label>
+                                    <input type="number" id="max-price" value="500" min="0" max="500">
+                                </div>
+                            </div>
+                            <button class="btn price-filter-btn">تصفية</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Color Filter -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">تصفية حسب اللون</h3>
+                        <div class="color-filter">
+                            <div class="color-option">
+                                <input type="checkbox" id="color-red">
+                                <label for="color-red" style="background-color: #ff6b6b;"></label>
+                                <span>أحمر</span>
+                            </div>
+                            <div class="color-option">
+                                <input type="checkbox" id="color-black">
+                                <label for="color-black" style="background-color: #000;"></label>
+                                <span>أسود</span>
+                            </div>
+                            <div class="color-option">
+                                <input type="checkbox" id="color-white">
+                                <label for="color-white" style="background-color: #fff; border: 1px solid #ddd;"></label>
+                                <span>أبيض</span>
+                            </div>
+                            <div class="color-option">
+                                <input type="checkbox" id="color-blue">
+                                <label for="color-blue" style="background-color: #007bff;"></label>
+                                <span>أزرق</span>
+                            </div>
+                            <div class="color-option">
+                                <input type="checkbox" id="color-pink">
+                                <label for="color-pink" style="background-color: #ff69b4;"></label>
+                                <span>وردي</span>
+                            </div>
+                            <div class="color-option">
+                                <input type="checkbox" id="color-beige">
+                                <label for="color-beige" style="background-color: #f5f5dc;"></label>
+                                <span>بيج</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Size Filter -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">تصفية حسب المقاس</h3>
+                        <div class="size-filter">
+                            <div class="size-option">
+                                <input type="checkbox" id="size-s">
+                                <label for="size-s">S</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-m">
+                                <label for="size-m">M</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-l">
+                                <label for="size-l">L</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-xl">
+                                <label for="size-xl">XL</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-xxl">
+                                <label for="size-xxl">XXL</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Featured Products -->
+                    <div class="sidebar-widget">
+                        <h3 class="widget-title">منتجات مميزة</h3>
+                        <div class="featured-products-sidebar">
+                            <!-- Product 1 -->
+                            <div class="featured-product">
+                                <div class="product-img">
+                                    <img src="product-side1.jpg" alt="منتج مميز">
+                                </div>
+                                <div class="product-info">
+                                    <h4>حمالة صدر نسائية</h4>
+                                    <div class="product-price">
+                                        <span>120 ج.م</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 2 -->
+                            <div class="featured-product">
+                                <div class="product-img">
+                                    <img src="product-side2.jpg" alt="منتج مميز">
+                                </div>
+                                <div class="product-info">
+                                    <h4>بوكسر رجالي</h4>
+                                    <div class="product-price">
+                                        <span>90 ج.م</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Product 3 -->
+                            <div class="featured-product">
+                                <div class="product-img">
+                                    <img src="product-side3.jpg" alt="منتج مميز">
+                                </div>
+                                <div class="product-info">
+                                    <h4>اندر حريمي</h4>
+                                    <div class="product-price">
+                                        <span>85 ج.م</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                
+                <!-- Main Shop Area -->
+                <main class="shop-main">
+                    <!-- Shop Controls -->
+                    <div class="shop-controls">
+                        <div class="view-options">
+                            <button class="view-option active" data-view="grid"><i class="fas fa-th"></i></button>
+                            <button class="view-option" data-view="list"><i class="fas fa-list"></i></button>
+                        </div>
+                        <div class="sort-options">
+                            <label for="sort-by">ترتيب حسب:</label>
+                            <select id="sort-by">
+                                <option value="default">الإفتراضي</option>
+                                <option value="price-low">السعر: من الأقل للأعلى</option>
+                                <option value="price-high">السعر: من الأعلى للأقل</option>
+                                <option value="name">الاسم: من أ إلى ي</option>
+                                <option value="newest">الأحدث</option>
+                                <option value="popular">الأكثر مبيعاً</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Products Grid -->
+                    <div class="products-grid shop-view">
+                        <!-- Product 1 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product1.jpg" alt="منتج 1">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="1"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="1"><i class="far fa-heart"></i></button>
+                                </div>
+                                <span class="discount-badge">-20%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">حمالة صدر نسائية</h3>
+                                <div class="product-price">
+                                    <span class="current-price">120 ج.م</span>
+                                    <span class="old-price">150 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="1">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 2 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="images/product2.jpg" alt="منتج 2">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="2"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="2"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">بوكسر رجالي</h3>
+                                <div class="product-price">
+                                    <span class="current-price">90 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="2">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 3 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product3.jpg" alt="منتج 3">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="3"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="3"><i class="far fa-heart"></i></button>
+                                </div>
+                                <span class="new-badge">جديد</span>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">طقم داخلى اولادي</h3>
+                                <div class="product-price">
+                                    <span class="current-price">155 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="3">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 4 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product4.jpg" alt="منتج 4">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="4"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="4"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">اندر حريمي</h3>
+                                <div class="product-price">
+                                    <span class="current-price">135 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="4">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 5 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product5.jpg" alt="منتج 5">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="5"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="5"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">بوكسر رجالي رياضية</h3>
+                                <div class="product-price">
+                                    <span class="current-price">110 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="5">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 6 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product6.jpg" alt="منتج 6">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="6"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="6"><i class="far fa-heart"></i></button>
+                                </div>
+                                <span class="discount-badge">-15%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">حمالة صدر رياضية</h3>
+                                <div class="product-price">
+                                    <span class="current-price">135 ج.م</span>
+                                    <span class="old-price">160 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="6">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 7 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product7.jpg" alt="منتج 7">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="7"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="7"><i class="far fa-heart"></i></button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">بوكسر اولادي</h3>
+                                <div class="product-price">
+                                    <span class="current-price">65 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="7">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 8 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="product8.jpg" alt="منتج 8">
+                                <div class="product-actions">
+                                    <button class="quick-view" data-id="8"><i class="fas fa-eye"></i></button>
+                                    <button class="add-to-wishlist" data-id="8"><i class="far fa-heart"></i></button>
+                                </div>
+                                <span class="new-badge">جديد</span>
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-title">اندرات بناتي</h3>
+                                <div class="product-price">
+                                    <span class="current-price">200 ج.م</span>
+                                </div>
+                                <button class="add-to-cart" data-id="8">أضف إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <a href="#" class="page-nav disabled"><i class="fas fa-chevron-left"></i></a>
+                        <a href="#" class="page-number active">1</a>
+                        <a href="#" class="page-number">2</a>
+                        <a href="#" class="page-number">3</a>
+                        <a href="#" class="page-number">4</a>
+                        <a href="#" class="page-number">5</a>
+                        <a href="#" class="page-nav"><i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+       <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-col">
+                    <h3>عن المتجر</h3>
+                    <p>StaylorBash متجر متخصص في بيع الملابس الداخلية للرجال والنساء والأطفال بأعلى جودة وأفضل الأسعار.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1Ya6FfEXMC/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://t.me/+7gnWTUahSjs2YmE0" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="shop.html">المتجر</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>خدمة العملاء</h3>
+                    <ul>
+                        <li><a href="contact.html">مركز المساعدة</a></li>
+                        <li><a href="track-order.html">تتبع الطلب</a></li>
+                        <li><a href="returns.html">الإرجاع والاستبدال</a></li>
+                        <li><a href="shipping.html">الشحن والتوصيل</a></li>
+                        <li><a href="privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="terms.html">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>معلومات الاتصال</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> العنوان: الاسكندرية ، مصر</li>
+                        <li><i class="fas fa-phone"></i> الهاتف: 01126121595</li>
+                        <li><i class="fas fa-envelope"></i> البريد الإلكتروني: staylorbash@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    &copy; 2021 StaylorBash Store. جميع الحقوق محفوظة.
+                </div>
+                <div class="payment-methods">
+                    <img src="visa.png" alt="فيزا">
+                    <img src="mastercard.png" alt="ماستركارد">
+                    <img src="paypal.png" alt="باي بال">
+                    <img src="cash-on-delivery.png" alt="الدفع عند الاستلام">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal (Same as index.html) -->
+    <div class="quick-view-modal">
+        <!-- Same modal content as index.html -->
+    </div>
+
+    <script src="script.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>>
+    <script src="shop.js"></script>
+</body>
+</html>y>
+</html>c="shop.js"></script>
+</body>
+</html>
